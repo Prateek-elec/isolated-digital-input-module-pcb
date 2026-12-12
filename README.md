@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="docs/banner.png" alt="PADS layout W004" width="100%"/>
+<img src="docs/banner.png" alt="Isolated Digital Input Module" width="100%"/>
 
-**W004: a 4-layer, 97 × 164 mm PCB layout with 108 parts and 118 nets, placed and routed in Siemens PADS Professional.**
+**16-channel isolated digital-input module for 24 V field signals. A 4-layer, 97 × 164 mm PCB layout with 108 parts and 118 nets, placed and routed in Siemens PADS Professional.**
 
 ![layers](https://img.shields.io/badge/layers-4-a855f7?style=for-the-badge)
 ![parts](https://img.shields.io/badge/parts-108-3b82f6?style=for-the-badge)
