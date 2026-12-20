@@ -17,6 +17,10 @@
 <img src="docs/screenshots/all.png" alt="PADS Professional screenshot, all layers" width="100%"/>
 <sub>Screenshot from PADS Professional with all layers shown.</sub>
 
+## Overview
+
+This is a **16-channel isolated digital input module** for **24 V industrial field signals**, laid out on **4 layers** in **Siemens PADS Professional** (108 parts, 97 × 164 mm). It's the input side of a **PLC or industrial controller**: it reads switches, sensors, limit switches and proximity sensors running at 24 V, and passes clean, **isolated** logic signals to the microcontroller.
+
 ## Highlights
 
 - 4-layer board with repeated output channels.
@@ -108,6 +112,26 @@ The most-used width is **20 mil**. Both outer layers run mostly 45°. Of the 1,3
 
 The board was opened read-only in PADS Professional through its automation interface. Traces, vias, pads, plane outlines and part outlines were exported, then drawn and measured with Python and matplotlib. Nothing was changed or saved in the board. The screenshots in this README come straight from PADS Professional; any silkscreen text that names the client's product was blacked out.
 
+## FAQ
+
+<details><summary><b>Why isolate 24 V inputs?</b></summary>
+
+Field wiring picks up surges, ground shifts and noise from motors and contactors. Isolation keeps those out of the logic side and protects the controller.
+
+</details>
+
+<details><summary><b>Why 4 layers?</b></summary>
+
+Sixteen identical channels repeat across the board. Inner layers carry power and ground, so each channel can be routed the same way on the outer layers.
+
+</details>
+
+## Related searches
+
+If you were looking for any of these, you are in the right place: **isolated digital input PCB** · **24V input module** · **PLC input board layout** · **16 channel digital input** · **industrial IO module PCB** · **PADS Professional layout example**.
+
+**Similar boards:** [Isolated digital output module](https://github.com/Prateek-elec/isolated-digital-output-module-pcb) · [CAN bus I/O controller](https://github.com/Prateek-elec/can-bus-io-controller-pcb) · [16-channel thermocouple logger](https://github.com/Prateek-elec/16ch-thermocouple-logger-pcb)
+
 ## More layouts
 
 <table>
@@ -125,5 +149,7 @@ The board was opened read-only in PADS Professional through its automation inter
 **If this layout helped you, drop a ⭐.**
 
 [![Follow](https://img.shields.io/badge/follow-@Prateek--elec-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Prateek-elec)
+
+Designed by Prateek Sarkar, freelance PCB designer · [Need a board like this? Get in touch](mailto:prateeksarkar07@gmail.com?subject=PCB%20design%20enquiry) · [More projects](https://github.com/Prateek-elec)
 
 </div>
